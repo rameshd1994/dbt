@@ -3,4 +3,4 @@ sources:
 - name: ebs
   schema: consumption
   tables:
-  - name: consumption.
+  - name: employee
